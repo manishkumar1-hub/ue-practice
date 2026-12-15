@@ -142,20 +142,12 @@
     ]
   },
   {
-    "id": "accordion-item",
-    "fields": [
+    "id": "accordion",
+    "feilds": [
       {
         "component": "text",
-        "valueType": "string",
-        "name": "summary",
-        "label": "Summary",
-        "value": ""
-      },
-      {
-        "component": "richtext",
-        "name": "text",
-        "label": "Text",
-        "valueType": "string",
+        "valueType": "String",
+        "name": "Heading",
         "value": ""
       }
     ]
