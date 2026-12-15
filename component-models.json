@@ -17,6 +17,12 @@
       {
         "component": "text",
         "valueType": "string",
+        "name": "redirect",
+        "label": "Redirect"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
         "name": "keywords",
         "multi": true,
         "label": "Keywords"
@@ -143,7 +149,21 @@
   },
   {
     "id": "accordion",
-    "feilds": [
+    "fields": [
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "summary",
+        "label": "Summary",
+        "value": ""
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "label": "Text",
+        "valueType": "string",
+        "value": ""
+      },
       {
         "component": "text",
         "valueType": "String",

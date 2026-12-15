@@ -16,6 +16,13 @@
           "label": "Description"
         },
         {
+          "component":"text",
+          "valueType":"string",
+          "name": "redirect",
+          "label":"Redirect"
+
+        },
+        {
           "component": "text",
           "valueType": "string",
           "name": "keywords",

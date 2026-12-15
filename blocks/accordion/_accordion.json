@@ -12,21 +12,14 @@
         "template": { "name": "Accordion Item", "model": "accordion-item" } } } } }
   ],
   "models": [
-    { "id": "accordion-item", "fields": [
+    { "id": "accordion-item", 
+      "id":"accordion",
+    "fields": [
       { "component": "text", "valueType": "string", "name": "summary", "label": "Summary", "value": "" },
-      { "component": "richtext", "name": "text", "label": "Text", "valueType": "string", "value": "" }
+      { "component": "richtext", "name": "text", "label": "Text", "valueType": "string", "value": "" },
+      { "component":"text","valueType":"String","name":"Heading","value":""}
     ] }
   ],
-  "models":[
-    {
-        "id":"accordion",
-        "feilds":[
-            { "component":"text","valueType":"String","name":"Heading","value":""}
-        ]
-        
-        
-    }
-
-  ],
+ 
   "filters": [ { "id": "accordion", "components": ["accordion-item"] } ]
 }
